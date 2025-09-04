@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-purple-900 via-purple-800 to-pink-800 min-h-screen;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-md bg-white/10 border border-white/20 shadow-xl;
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-md bg-black/20 border border-white/10;
+  }
+  
+  .glow-purple {
+    @apply shadow-glow;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-purple-200 to-pink-200 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:from-purple-600 hover:to-pink-600 hover:shadow-glow active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply glass-card text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 hover:bg-white/20 active:scale-95;
+  }
+  
+  .score-circle {
+    @apply relative w-32 h-32 rounded-full bg-gradient-to-br from-purple-400 to-pink-400 flex items-center justify-center shadow-glow;
+  }
+  
+  .mood-emoji {
+    @apply text-2xl p-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/20 hover:scale-110 transition-all duration-200 cursor-pointer;
+  }
+  
+  .activity-card {
+    @apply glass-card p-4 rounded-lg hover:bg-white/15 transition-all duration-200 cursor-pointer;
+  }
+  
+  .progress-bar {
+    @apply w-full h-2 bg-white/20 rounded-full overflow-hidden;
+  }
+  
+  .progress-fill {
+    @apply h-full bg-gradient-to-r from-purple-400 to-pink-400 transition-all duration-500 ease-out;
+  }
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 92, 246, 0.5) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.5);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.7);
+}
