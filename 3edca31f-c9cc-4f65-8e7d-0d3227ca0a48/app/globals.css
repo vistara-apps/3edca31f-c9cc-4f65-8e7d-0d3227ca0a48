@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(220, 30%, 98%);
+  --foreground: hsl(220, 30%, 15%);
+  --surface: hsl(220, 30%, 100%);
+  --primary: hsl(220, 80%, 50%);
+  --accent: hsl(160, 70%, 45%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: hsl(220, 30%, 8%);
+    --foreground: hsl(220, 30%, 95%);
+    --surface: hsl(220, 30%, 15%);
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, 
+    rgb(139, 69, 19) 0%, 
+    rgb(147, 51, 234) 25%, 
+    rgb(79, 70, 229) 50%, 
+    rgb(59, 130, 246) 75%, 
+    rgb(16, 185, 129) 100%);
+}
+
+.glass-card {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass-card {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
